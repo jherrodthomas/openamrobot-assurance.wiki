@@ -11,6 +11,8 @@ product. For the state, use the [roadmap](Roadmap-and-status) and the
 
 ## Merged pull requests
 
-_No merge history is available in this checkout._
+### 2026-10-26
+
+- [#4](https://github.com/jherrodthomas/openamrobot-assurance/pull/4) README hero from upstream's CAD; WP-C-07 and WP-C-08 cybersecurity; Gazebo scenario tests
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/openamrobot-assurance/pulls?q=is%3Apr+is%3Amerged+base%3Amain).
