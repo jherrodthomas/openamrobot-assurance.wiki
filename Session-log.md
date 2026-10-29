@@ -11,10 +11,6 @@ product. For the state, use the [roadmap](Roadmap-and-status) and the
 
 ## Merged pull requests
 
-### 2026-10-28
-
-- [#5](https://github.com/jherrodthomas/openamrobot-assurance/pull/5) WP-C-03 v0.7: risk worksheet, spreadsheet, and a sheet and picture for every high-risk hazard
-
 ### 2026-10-26
 
 - [#4](https://github.com/jherrodthomas/openamrobot-assurance/pull/4) README hero from upstream's CAD; WP-C-07 and WP-C-08 cybersecurity; Gazebo scenario tests
